@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SOLDIERS LEAVE SYSTEM - DURNIBAR AGARO</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+
+  <script src="firebase.js"></script>
+  <script src="app.js"></script>
+
+  <style>
+    body{
+      font-family:Arial;
+      text-align:center;
+      padding:10px;
+      background:#f5f6fa;
+    }
+
+    input,button,select{
+      padding:10px;
+      margin:5px;
+      width:90%;
+      max-width:320px;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      background:white;
+    }
+
+    th,td{
+      border:1px solid #ddd;
+      padding:8px;
+    }
+
+    th{
+      background:#2c3e50;
+      color:white;
+    }
+
+    button{
+      background:#2c3e50;
+      color:white;
+      border:none;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#1a242f;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>SOLDIERS LEAVE SYSTEM<br><span style="font-size:14px;">DURNIBAR AGARO</span></h2>
+
+<hr>
+
+<!-- ADMIN LOGIN -->
+<h3>Admin Login</h3>
+<input id="adminId" placeholder="Admin ID">
+<input id="adminPass" type="password" placeholder="Admin Password">
+<button onclick="adminLogin()">Login Admin</button>
+
+<hr>
+
+<!-- USER LOGIN -->
+<h3>User Login</h3>
+<input id="armyNo" placeholder="Army No">
+<input id="password" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+
+<hr>
+
+<!-- REGISTRATION -->
+<h3>Register</h3>
+<input id="r_id" placeholder="Army No">
+<input id="r_name" placeholder="Name">
+
+<select id="r_rank">
+  <option>swo</option>
+  <option>wo</option>
+  <option>sgt</option>
+  <option>cpl</option>
+  <option>lcpl</option>
+  <option>snk</option>
+</select>
+
+<select id="r_coy">
+  <option>A Coy</option>
+  <option>B Coy</option>
+  <option>C Coy</option>
+</select>
+
+<input id="r_district" placeholder="District">
+<input id="r_mobile" placeholder="Mobile">
+<input id="r_password" type="password" placeholder="Password">
+
+<button onclick="register()">Register</button>
+
+<hr>
+
+<!-- LEAVE -->
+<h3>Leave</h3>
+<input id="leaveDays" type="number" placeholder="Leave Days">
+<button onclick="saveLeave()">Save Leave</button>
+
+<hr>
+
+<div id="profile"></div>
+<h3>Priority List</h3>
+<div id="priority"></div>
+
+</body>
+</html>
